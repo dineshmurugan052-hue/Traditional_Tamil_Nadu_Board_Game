@@ -1,0 +1,6 @@
+{
+  "name": "Pallankuzhi — Traditional Tamil Nadu Board Game",
+  "description": "An interactive online & offline two-player South Indian Pallankuzhi (Sadhuram style) board game with private match rooms, custom player names, live voice chat, live text chat, emoji reactions, real-time synchronized sowing, Pasu captures, Thadavuthal / Thudaippu, and Dead Pits.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
